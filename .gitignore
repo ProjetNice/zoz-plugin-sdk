@@ -1,0 +1,14 @@
+/build/
+/out/
+.vs/
+*.obj
+*.class
+*.jar
+*.lib
+*.dll
+*.exe
+*.pdb
+.env
+*.key
+*.pfx
+*.pem

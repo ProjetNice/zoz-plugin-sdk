@@ -1,0 +1,13 @@
+zoz Provider SDK source sharing and integration notice
+
+This export is provided for recipients to inspect, share, modify and compile
+the SDK source and integrate providers with the zoz v1 wire protocol.
+The repository owner's existing rights and any upstream license terms remain
+applicable. This notice does not grant rights to the complete zoz application,
+third-party software, game assets, maps, credentials or other project materials.
+
+No warranty is provided for this SDK export. Integration and deployment should
+be verified against the receiving application's protocol and version.
+
+Third-party json.hpp retains its original MIT license and copyright notice.
+See THIRD_PARTY_NOTICES.txt and the notice embedded in third_party/json.hpp.
